@@ -49,6 +49,8 @@ The split prevents original 529×529 geometry/parameter-block overlap. Reduced 6
 
 ## GitHub data handling
 
-NPZ arrays are configured for Git LFS in `.gitattributes`, including the approximately 210 MiB K-space training file. When publishing use a Git LFS capable workflow (`git lfs install`, followed by normal Git add/commit/push), or put the data in a release/data repository and update the download instructions. The folder contains full data bytes, not LFS pointer placeholders. No repository has been created or uploaded by this packaging step.
+NPZ arrays are configured for Git LFS in `.gitattributes`, including the approximately 210 MiB K-space training file. Use a Git LFS capable workflow (`git lfs install`, followed by normal Git add/commit/push). The local folder contains full data bytes. After cloning, run `git lfs pull` to retrieve arrays if they were not fetched automatically.
+
+Repository: https://github.com/leishuangteng/FFTBIC-Core — private, under the author account `leishuangteng`.
 
 Historical experiments, random splits, smoke runs, intermediate checkpoints, PPT/Word documents and trained model weights are omitted. No open-source license was selected automatically.

@@ -20,4 +20,4 @@
 
 原始 MAT/529 阵列、原始数据构建脚本、随机划分、旧 invQ、补充消融/外部基线、权重和中间检查点未纳入首版。本包从已处理的严格划分数据开始复现。
 
-GitHub 上传时需使用 Git LFS 支持的数据上传方式。当前仅完成本地整理，未上传。
+GitHub 仓库： https://github.com/leishuangteng/FFTBIC-Core 。所属账号为 leishuangteng，设置为私有。数据通过 Git LFS 上传；克隆后可执行 `git lfs pull` 获取完整数组。
