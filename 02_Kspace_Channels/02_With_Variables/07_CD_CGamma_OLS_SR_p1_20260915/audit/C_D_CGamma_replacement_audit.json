@@ -1,0 +1,343 @@
+{
+  "created_at_utc": "2026-09-15T07:25:56.158871+00:00",
+  "output_npz": "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\01_Data_and_Processed\\01_Processed_For_DeepLearning\\C_D_C_Gamma_current2015.npz",
+  "old_sha256": "7d09694fcb6efb1c43f4c38e4077cc3d40263117d5f63f6957933b0c777ff213",
+  "new_sha256": "9caf94d8a854143b40cf7c9ded83df17161a6d1a742364f523fbfe282f009e9f",
+  "replacement_authorized_by_user": true,
+  "source_channel_root": "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\01_Data_and_Processed\\00_New_Original_Data\\channels_CD_CGamma",
+  "source_aggregate_npz": "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\01_Data_and_Processed\\00_New_Original_Data\\channels_CD_CGamma\\all_2023_CD_CGamma_529.npz",
+  "source_channel_files": {
+    "AC": {
+      "channel_file": "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\01_Data_and_Processed\\00_New_Original_Data\\channels_CD_CGamma\\AC_CD_CGamma_289_529.npz",
+      "source_kspace_npz": "D:\\againbic_529_arrays_20260911\\kspace\\AC_kspace_289_529.npz",
+      "source_kspace_exists": true,
+      "grid_size": 529,
+      "n_rows": 289,
+      "C_D_min": 51108558384.68433,
+      "C_D_max": 57188449440.812164,
+      "C_Gamma_min": 11.1030855178833,
+      "C_Gamma_max": 11.218977928161621
+    },
+    "AD": {
+      "channel_file": "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\01_Data_and_Processed\\00_New_Original_Data\\channels_CD_CGamma\\AD_CD_CGamma_289_529.npz",
+      "source_kspace_npz": "D:\\againbic_529_arrays_20260911\\kspace\\AD_kspace_289_529.npz",
+      "source_kspace_exists": true,
+      "grid_size": 529,
+      "n_rows": 289,
+      "C_D_min": 68887678822.8402,
+      "C_D_max": 104380166353.47112,
+      "C_Gamma_min": 11.21426010131836,
+      "C_Gamma_max": 11.320579528808594
+    },
+    "CSR": {
+      "channel_file": "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\01_Data_and_Processed\\00_New_Original_Data\\channels_CD_CGamma\\CSR_CD_CGamma_289_529.npz",
+      "source_kspace_npz": "D:\\againbic_529_arrays_20260911\\kspace\\CSR_kspace_289_529.npz",
+      "source_kspace_exists": true,
+      "grid_size": 529,
+      "n_rows": 289,
+      "C_D_min": 1814323241.273573,
+      "C_D_max": 47763513247.444824,
+      "C_Gamma_min": 10.464020729064941,
+      "C_Gamma_max": 11.334372520446777
+    },
+    "DAN": {
+      "channel_file": "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\01_Data_and_Processed\\00_New_Original_Data\\channels_CD_CGamma\\DAN_CD_CGamma_289_529.npz",
+      "source_kspace_npz": "D:\\againbic_529_arrays_20260911\\kspace\\DAN_kspace_289_529.npz",
+      "source_kspace_exists": true,
+      "grid_size": 529,
+      "n_rows": 289,
+      "C_D_min": 162846298959.0337,
+      "C_D_max": 194167113191.43707,
+      "C_Gamma_min": 10.905097961425781,
+      "C_Gamma_max": 11.428574562072754
+    },
+    "PX": {
+      "channel_file": "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\01_Data_and_Processed\\00_New_Original_Data\\channels_CD_CGamma\\PX_CD_CGamma_289_529.npz",
+      "source_kspace_npz": "D:\\againbic_529_arrays_20260911\\kspace\\PX_kspace_289_529.npz",
+      "source_kspace_exists": true,
+      "grid_size": 529,
+      "n_rows": 289,
+      "C_D_min": 62408522210.632164,
+      "C_D_max": 113335310779.06354,
+      "C_Gamma_min": 10.524109840393066,
+      "C_Gamma_max": 11.498979568481445
+    },
+    "SR": {
+      "channel_file": "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\01_Data_and_Processed\\00_New_Original_Data\\channels_CD_CGamma\\SR_CD_CGamma_289_529.npz",
+      "source_kspace_npz": "D:\\againbic_529_arrays_20260911\\kspace\\SR_kspace_289_529.npz",
+      "source_kspace_exists": true,
+      "grid_size": 529,
+      "n_rows": 289,
+      "C_D_min": 102803975490.47194,
+      "C_D_max": 195873381907.61005,
+      "C_Gamma_min": 11.116863250732422,
+      "C_Gamma_max": 11.238810539245605
+    },
+    "TY": {
+      "channel_file": "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\01_Data_and_Processed\\00_New_Original_Data\\channels_CD_CGamma\\TY_CD_CGamma_289_529.npz",
+      "source_kspace_npz": "D:\\againbic_529_arrays_20260911\\kspace\\TY_kspace_289_529.npz",
+      "source_kspace_exists": true,
+      "grid_size": 529,
+      "n_rows": 289,
+      "C_D_min": 6759682169.646868,
+      "C_D_max": 56139669002.006454,
+      "C_Gamma_min": 10.156936645507812,
+      "C_Gamma_max": 11.520524978637695
+    }
+  },
+  "strict_kspace_root": "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\01_Data_and_Processed\\01_Processed_For_DeepLearning\\strict_split\\kspace",
+  "random_manifest": "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\01_Data_and_Processed\\01_Processed_For_DeepLearning\\random_split\\tables\\split_manifest.csv",
+  "n_source_rows": 2023,
+  "n_strict_rows": 2015,
+  "structure_counts": {
+    "AC": 289,
+    "AD": 289,
+    "CSR": 282,
+    "DAN": 288,
+    "PX": 289,
+    "SR": 289,
+    "TY": 289
+  },
+  "excluded_from_strict": [
+    "CSR187",
+    "CSR204",
+    "CSR221",
+    "CSR238",
+    "CSR255",
+    "CSR272",
+    "CSR289",
+    "DAN231"
+  ],
+  "record_alignment": "strict k-space record_id exact match; canonical full_dataset_index order; p1/p2 indices and values checked",
+  "grid_size": 529,
+  "center_excluded": true,
+  "center_offset_mn": [
+    0,
+    0
+  ],
+  "fft_convention": "fftshift(fft2(eps2d - mean(eps2d)))",
+  "definition_C_D": "sum(|FFT_529(eps2d-mean(eps2d))|^2) at the supplied noncentral offsets (1,-1),(-1,1),(2,-2),(-2,2); (0,0) excluded",
+  "definition_C_Gamma": "mean(log(1+|FFT_529(eps2d-mean(eps2d))|)) over the supplied centered 7x7 offsets; (0,0) excluded (48 points)",
+  "C_D_offsets_mn": [
+    [
+      1,
+      -1
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      2,
+      -2
+    ],
+    [
+      -2,
+      2
+    ]
+  ],
+  "C_Gamma_offsets_mn": [
+    [
+      -3,
+      -3
+    ],
+    [
+      -3,
+      -2
+    ],
+    [
+      -3,
+      -1
+    ],
+    [
+      -3,
+      0
+    ],
+    [
+      -3,
+      1
+    ],
+    [
+      -3,
+      2
+    ],
+    [
+      -3,
+      3
+    ],
+    [
+      -2,
+      -3
+    ],
+    [
+      -2,
+      -2
+    ],
+    [
+      -2,
+      -1
+    ],
+    [
+      -2,
+      0
+    ],
+    [
+      -2,
+      1
+    ],
+    [
+      -2,
+      2
+    ],
+    [
+      -2,
+      3
+    ],
+    [
+      -1,
+      -3
+    ],
+    [
+      -1,
+      -2
+    ],
+    [
+      -1,
+      -1
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      -1,
+      2
+    ],
+    [
+      -1,
+      3
+    ],
+    [
+      0,
+      -3
+    ],
+    [
+      0,
+      -2
+    ],
+    [
+      0,
+      -1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      -3
+    ],
+    [
+      1,
+      -2
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      -3
+    ],
+    [
+      2,
+      -2
+    ],
+    [
+      2,
+      -1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      -3
+    ],
+    [
+      3,
+      -2
+    ],
+    [
+      3,
+      -1
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "C_D_range": [
+    1814323241.273573,
+    195873381907.61005
+  ],
+  "C_Gamma_range": [
+    10.156936645507812,
+    11.520524978637695
+  ],
+  "dtype_C_D": "float64",
+  "dtype_C_Gamma": "float32"
+}

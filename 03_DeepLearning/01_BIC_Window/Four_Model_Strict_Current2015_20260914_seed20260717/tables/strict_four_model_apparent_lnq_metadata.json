@@ -1,0 +1,37 @@
+{
+  "status": "ok",
+  "scope": "strict current-2015 four-model test predictions",
+  "split": {
+    "train": 1556,
+    "validation": 238,
+    "test": 221
+  },
+  "seeds": [
+    20260717,
+    20260718,
+    20260719,
+    20260720,
+    20260721
+  ],
+  "variants": [
+    "real_background_only",
+    "k_background_only",
+    "real_plus_9x9_k_peak",
+    "k_plus_9x9_k_peak"
+  ],
+  "logarithm": "natural log",
+  "q_definition": "apparent Q = wavelength at predicted/true spectral minimum divided by linearly interpolated half-depth width",
+  "baseline_rule": "mean of the median of the first and last three values in a +/-20-index neighborhood around each spectrum's own minimum",
+  "minimum_depth": 0.02,
+  "comparison_mask": "fixed eligibility: true spectrum has finite apparent Q; each model reports its resolution rate and conditional errors on its finite subset",
+  "primary_error": "ln(apparent Q from prediction) versus ln(interpolated_q label), conditional on that model resolving Q",
+  "secondary_error": "ln(apparent Q from prediction) versus ln(apparent Q from true spectrum)",
+  "source_test_data": "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\01_Data_and_Processed\\01_Processed_For_DeepLearning\\strict_split\\realspace\\test.npz",
+  "source_predictions": "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\03_DeepLearning\\01_BIC_Window\\Four_Model_Strict_Current2015_20260914_seed20260717\\audit\\seed_<seed>_<variant>_test_predictions.npz",
+  "outputs": [
+    "tables/strict_four_model_apparent_lnq_by_seed.csv",
+    "tables/strict_four_model_apparent_lnq_mean_std.csv",
+    "tables/strict_four_model_lnq_comparison_compact.csv",
+    "tables/strict_four_model_apparent_lnq_detail.csv"
+  ]
+}

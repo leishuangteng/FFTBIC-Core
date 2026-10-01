@@ -1,0 +1,18 @@
+{
+  "read_after_all_training": true,
+  "checkpoint_count_before_test": 20,
+  "seeds": [
+    20260717,
+    20260718,
+    20260719,
+    20260720,
+    20260721
+  ],
+  "variants": [
+    "real_background_only",
+    "k_background_only",
+    "real_plus_9x9_k_peak",
+    "k_plus_9x9_k_peak"
+  ],
+  "test_n": 221
+}

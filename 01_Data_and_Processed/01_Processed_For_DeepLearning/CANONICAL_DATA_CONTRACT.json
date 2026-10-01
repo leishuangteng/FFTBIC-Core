@@ -1,0 +1,54 @@
+{
+  "status": "ok",
+  "canonical_sample_count": 2015,
+  "source_sample_count": 2016,
+  "excluded_record_ids": [
+    "DAN231"
+  ],
+  "canonical_index": "full_dataset_index is reindexed 0..2014; source_full_dataset_index preserves the old 0..2015 index",
+  "realspace": {
+    "contract": "full 529x529 eps2d proportional sample [::8,::8], one channel, 67x67; train-only normalization",
+    "sampling": "full 529x529 eps2d, proportional sample [::8,::8] -> 67x67; not a center crop",
+    "default_files": "random_split/realspace or strict_split/realspace train.npz/val.npz/test.npz"
+  },
+  "kspace": {
+    "contract": "five raw FFT channels center-cropped from 529x529 [231:298,231:298], 67x67; train-only normalization",
+    "sampling": "raw 529x529 FFT center crop [231:298,231:298] -> 67x67",
+    "channel_order": [
+      "fft_raw_real",
+      "fft_raw_imag",
+      "fft_raw_abs_log",
+      "sin_fft_raw_phase",
+      "cos_fft_raw_phase"
+    ],
+    "default_files": "random_split/kspace or strict_split/kspace train.npz/val.npz/test.npz"
+  },
+  "split_counts": {
+    "random_split": {
+      "train": 1409,
+      "val": 300,
+      "test": 306
+    },
+    "strict_split": {
+      "train": 1556,
+      "val": 238,
+      "test": 221
+    }
+  },
+  "source_spectra": {
+    "path": "source_spectra/againbic_7structures_bic_window_spectra_eps_kspace_CSR7excluded.npz",
+    "role": "spectra/labels plus proportional eps2d; raw K features are not stored under fft_raw_* here",
+    "removed_legacy_fft_fields": [
+      "fft_delta_imag",
+      "fft_delta_phase",
+      "fft_delta_real",
+      "fft_delta_abs_log",
+      "fft_raw_imag",
+      "fft_raw_abs_log",
+      "fft_raw_real",
+      "fft_raw_phase"
+    ]
+  },
+  "archive_path": null,
+  "package_note": "Path is relative to this contract. Training results are included in 03_DeepLearning."
+}

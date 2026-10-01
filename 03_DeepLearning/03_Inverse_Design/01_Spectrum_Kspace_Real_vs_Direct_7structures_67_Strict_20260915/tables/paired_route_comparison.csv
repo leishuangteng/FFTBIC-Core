@@ -1,0 +1,4 @@
+﻿comparison,metric,n,mean_difference,bootstrap_95ci_low,bootstrap_95ci_high,left_better_fraction,bootstrap_resamples,interpretation
+spectrum_to_kspace_to_real_konly minus spectrum_to_kspace_to_real,per-sample foreground IoU,221,0.018566817960548706,-0.00425194919682107,0.039256750137436104,0.8190045248868778,10000,single-seed paired descriptive comparison; not a multi-seed architecture significance test
+spectrum_direct_to_real minus spectrum_to_kspace_to_real,per-sample foreground IoU,221,-0.07306948566321436,-0.0907721877114712,-0.05555551459212535,0.23529411764705882,10000,single-seed paired descriptive comparison; not a multi-seed architecture significance test
+spectrum_direct_to_real minus spectrum_to_kspace_to_real_konly,per-sample foreground IoU,221,-0.09163630362376304,-0.11158142241192642,-0.07114788578212658,0.12669683257918551,10000,single-seed paired descriptive comparison; not a multi-seed architecture significance test

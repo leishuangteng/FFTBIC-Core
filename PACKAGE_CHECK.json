@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "python_executable": "C:\\Users\\lst12\\.conda\\envs\\Ta\\python.exe",
+  "manifest_files": 142,
+  "total_MiB": 405.68,
+  "split_counts": {
+    "realspace/train": 1556,
+    "realspace/val": 238,
+    "realspace/test": 221,
+    "kspace/train": 1556,
+    "kspace/val": 238,
+    "kspace/test": 221
+  },
+  "sha256_verified": true,
+  "python_syntax_and_imports_verified": true,
+  "training_rerun": false,
+  "forward_predictions": 20,
+  "inverse_predictions": 3
+}

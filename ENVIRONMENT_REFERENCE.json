@@ -1,0 +1,13 @@
+{
+  "environment": "Ta",
+  "python": "3.11.9 | packaged by Anaconda, Inc. | (main, Apr 19 2024, 16:40:41) [MSC v.1916 64 bit (AMD64)]",
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.14.1",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.5.2",
+    "matplotlib": "3.9.2",
+    "torch": "2.5.0"
+  },
+  "note": "Validated using the user-selected Ta environment; not a historical training lockfile."
+}

@@ -1,0 +1,176 @@
+{
+  "status": "complete",
+  "scientific_scope": "seven-structure BIC-window spectrum inverse reconstruction",
+  "structures": [
+    "AC",
+    "AD",
+    "CSR",
+    "DAN",
+    "PX",
+    "SR",
+    "TY"
+  ],
+  "dataset": "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\01_Data_and_Processed\\01_Processed_For_DeepLearning\\strict_split",
+  "raw_realspace_source": "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\01_Data_and_Processed\\01_Processed_For_DeepLearning\\strict_split\\realspace",
+  "split": {
+    "train": 1556,
+    "val": 238,
+    "test": 221
+  },
+  "test_geometry_overlap_with_train": 68,
+  "novel_geometry_test_n": 153,
+  "input": "current BIC spectrum[2001] + normalized wavelength[2001]",
+  "target": "binary 67x67 eps2d mask from the current 67x67 real-space package",
+  "label_use": "auxiliary seven-class supervision and predicted class probabilities; no ground-truth label supplied to decoder at inference",
+  "routes": {
+    "spectrum_to_kspace_to_real": "complex rFFT2 prediction and irFFT2; optimized with K-space plus real-space reconstruction losses",
+    "spectrum_to_kspace_to_real_konly": "complex rFFT2 prediction and irFFT2; optimized with K-space reconstruction loss only, plus shared auxiliary class loss",
+    "spectrum_direct_to_real": "transpose-convolution real-space decoder optimized with real-space reconstruction losses"
+  },
+  "losses": {
+    "spectrum_to_kspace_to_real": "weighted BCE(real) + 0.75 Dice(real) + 0.08 SmoothL1(K) + 0.20 class CE",
+    "spectrum_to_kspace_to_real_konly": "SmoothL1(K) + 0.20 class CE; no real-space BCE or Dice",
+    "spectrum_direct_to_real": "weighted BCE(real) + 0.75 Dice(real) + 0.20 class CE"
+  },
+  "foreground_fraction_train": 0.14019517600536346,
+  "seed": 20260717,
+  "device": "cuda",
+  "torch_version": "2.5.0",
+  "model_training": {
+    "spectrum_to_kspace_to_real": {
+      "parameters": 2617355,
+      "loss_mode": "k_real_joint",
+      "epochs_run": 50,
+      "best_val_loss": 0.2015571038262183,
+      "training_seconds": 33.58884048461914
+    },
+    "spectrum_to_kspace_to_real_konly": {
+      "parameters": 2617355,
+      "loss_mode": "k_only",
+      "epochs_run": 86,
+      "best_val_loss": 0.2574624852472995,
+      "training_seconds": 52.958739280700684
+    },
+    "spectrum_direct_to_real": {
+      "parameters": 2541200,
+      "loss_mode": "real_only",
+      "epochs_run": 47,
+      "best_val_loss": 0.20725081147266036,
+      "training_seconds": 48.72158670425415
+    }
+  },
+  "test_metrics": [
+    {
+      "route": "spectrum_to_kspace_to_real",
+      "subset": "all_test",
+      "n": 221,
+      "pixel_accuracy": 0.989808168585048,
+      "foreground_iou_mean": 0.9257924084330628,
+      "foreground_iou_median": 0.9241758241758242,
+      "dice_mean": 0.959176723245705,
+      "probability_mae": 0.015161635354161263,
+      "aux_class_accuracy": 0.9909502262443439,
+      "exact_mask_accuracy": 0.00904977375565611
+    },
+    {
+      "route": "spectrum_to_kspace_to_real",
+      "subset": "novel_geometry_test",
+      "n": 153,
+      "pixel_accuracy": 0.9888267180340615,
+      "foreground_iou_mean": 0.9199232622898005,
+      "foreground_iou_median": 0.9184652278177458,
+      "dice_mean": 0.955265302989022,
+      "probability_mae": 0.015317586250603199,
+      "aux_class_accuracy": 0.9869281045751634,
+      "exact_mask_accuracy": 0.006535947712418301
+    },
+    {
+      "route": "spectrum_to_kspace_to_real_konly",
+      "subset": "all_test",
+      "n": 221,
+      "pixel_accuracy": 0.991415919658814,
+      "foreground_iou_mean": 0.9443592263936114,
+      "foreground_iou_median": 0.9749552772808586,
+      "dice_mean": 0.9602327710906967,
+      "probability_mae": 0.030006159096956253,
+      "aux_class_accuracy": 0.9864253393665159,
+      "exact_mask_accuracy": 0.11764705882352941
+    },
+    {
+      "route": "spectrum_to_kspace_to_real_konly",
+      "subset": "novel_geometry_test",
+      "n": 153,
+      "pixel_accuracy": 0.9886039512708625,
+      "foreground_iou_mean": 0.9272270547179515,
+      "foreground_iou_median": 0.969309462915601,
+      "dice_mean": 0.9464745292114063,
+      "probability_mae": 0.03320494666695595,
+      "aux_class_accuracy": 0.9803921568627451,
+      "exact_mask_accuracy": 0.0
+    },
+    {
+      "route": "spectrum_direct_to_real",
+      "subset": "all_test",
+      "n": 221,
+      "pixel_accuracy": 0.9755531117291237,
+      "foreground_iou_mean": 0.8527229227698485,
+      "foreground_iou_median": 0.8993399339933993,
+      "dice_mean": 0.9131077699763261,
+      "probability_mae": 0.026716213673353195,
+      "aux_class_accuracy": 0.9140271493212669,
+      "exact_mask_accuracy": 0.0
+    },
+    {
+      "route": "spectrum_direct_to_real",
+      "subset": "novel_geometry_test",
+      "n": 153,
+      "pixel_accuracy": 0.9683219838763455,
+      "foreground_iou_mean": 0.8155200941088643,
+      "foreground_iou_median": 0.8640776699029126,
+      "dice_mean": 0.8893883686018136,
+      "probability_mae": 0.034206829965114594,
+      "aux_class_accuracy": 0.8758169934640523,
+      "exact_mask_accuracy": 0.0
+    }
+  ],
+  "paired_route_comparisons": [
+    {
+      "comparison": "spectrum_to_kspace_to_real_konly minus spectrum_to_kspace_to_real",
+      "metric": "per-sample foreground IoU",
+      "n": 221,
+      "mean_difference": 0.018566817960548706,
+      "bootstrap_95ci_low": -0.00425194919682107,
+      "bootstrap_95ci_high": 0.039256750137436104,
+      "left_better_fraction": 0.8190045248868778,
+      "bootstrap_resamples": 10000,
+      "interpretation": "single-seed paired descriptive comparison; not a multi-seed architecture significance test"
+    },
+    {
+      "comparison": "spectrum_direct_to_real minus spectrum_to_kspace_to_real",
+      "metric": "per-sample foreground IoU",
+      "n": 221,
+      "mean_difference": -0.07306948566321436,
+      "bootstrap_95ci_low": -0.0907721877114712,
+      "bootstrap_95ci_high": -0.05555551459212535,
+      "left_better_fraction": 0.23529411764705882,
+      "bootstrap_resamples": 10000,
+      "interpretation": "single-seed paired descriptive comparison; not a multi-seed architecture significance test"
+    },
+    {
+      "comparison": "spectrum_direct_to_real minus spectrum_to_kspace_to_real_konly",
+      "metric": "per-sample foreground IoU",
+      "n": 221,
+      "mean_difference": -0.09163630362376304,
+      "bootstrap_95ci_low": -0.11158142241192642,
+      "bootstrap_95ci_high": -0.07114788578212658,
+      "left_better_fraction": 0.12669683257918551,
+      "bootstrap_resamples": 10000,
+      "interpretation": "single-seed paired descriptive comparison; not a multi-seed architecture significance test"
+    }
+  ],
+  "limitations": [
+    "The inverse spectrum-to-geometry map is non-unique; one paired target is learned for each spectrum.",
+    "The fixed random split contains repeated 67x67 geometries across splits, so novel_geometry_test is reported separately.",
+    "This experiment reconstructs dielectric masks, not continuous fabrication parameters and not unseen topology classes."
+  ]
+}

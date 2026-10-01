@@ -1,0 +1,6 @@
+﻿seed,real_train_epoch_lt_0p05,k_train_epoch_lt_0p05,k_minus_real_train_epoch_lt_0p05,k_reduction_percent_train_epoch_lt_0p05,real_val_epoch_lt_0p05,k_val_epoch_lt_0p05,k_minus_real_val_epoch_lt_0p05,k_reduction_percent_val_epoch_lt_0p05,real_train_epoch_lt_0p04,k_train_epoch_lt_0p04,k_minus_real_train_epoch_lt_0p04,k_reduction_percent_train_epoch_lt_0p04,real_val_epoch_lt_0p04,k_val_epoch_lt_0p04,k_minus_real_val_epoch_lt_0p04,k_reduction_percent_val_epoch_lt_0p04,real_train_epoch_lt_0p03,k_train_epoch_lt_0p03,k_minus_real_train_epoch_lt_0p03,k_reduction_percent_train_epoch_lt_0p03,real_val_epoch_lt_0p03,k_val_epoch_lt_0p03,k_minus_real_val_epoch_lt_0p03,k_reduction_percent_val_epoch_lt_0p03
+20260717,nan,32.0,nan,nan,nan,nan,nan,nan,nan,40.0,nan,nan,nan,nan,nan,nan,nan,55.0,nan,nan,nan,nan,nan,nan
+20260718,nan,33.0,nan,nan,nan,nan,nan,nan,nan,44.0,nan,nan,nan,nan,nan,nan,nan,63.0,nan,nan,nan,nan,nan,nan
+20260719,nan,32.0,nan,nan,nan,nan,nan,nan,nan,40.0,nan,nan,nan,nan,nan,nan,nan,55.0,nan,nan,nan,nan,nan,nan
+20260720,nan,32.0,nan,nan,nan,nan,nan,nan,nan,41.0,nan,nan,nan,nan,nan,nan,nan,54.0,nan,nan,nan,nan,nan,nan
+20260721,nan,33.0,nan,nan,nan,nan,nan,nan,nan,40.0,nan,nan,nan,nan,nan,nan,nan,60.0,nan,nan,nan,nan,nan,nan

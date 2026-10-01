@@ -1,0 +1,72 @@
+{
+  "status": "ok",
+  "canonical": true,
+  "sample_count": 2015,
+  "source_sample_count": 2016,
+  "excluded_record_ids": [
+    "DAN231"
+  ],
+  "policy": "geometry_sha256_529_grouped_plus_structure_specific_primary_scan_axis_blocked",
+  "counts": {
+    "train": 1556,
+    "val": 238,
+    "test": 221
+  },
+  "fractions": {
+    "train": 0.7722084367245657,
+    "val": 0.11811414392059554,
+    "test": 0.10967741935483871
+  },
+  "geometry_hash_unique_count": 2015,
+  "geometry_hash_intersections": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "parameter_block_intersections": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "component_count": 119,
+  "train_only_normalization": {
+    "real_mean": [
+      2.5604307651519775
+    ],
+    "real_std": [
+      3.864363193511963
+    ],
+    "k_mean": [
+      62.38883972167969,
+      2.1845444290319316e-12,
+      7.444349765777588,
+      -4.234104928647897e-13,
+      -0.00011085889855166897
+    ],
+    "k_std": [
+      18443.65234375,
+      6159.43408203125,
+      1.4197231531143188,
+      0.6238004565238953,
+      0.7815836071968079
+    ]
+  },
+  "modality_contracts": {
+    "realspace": "full 529x529 eps2d proportional sample [::8,::8], one channel, 67x67; train-only normalization",
+    "kspace": "five raw FFT channels center-cropped from 529x529 [231:298,231:298], 67x67; train-only normalization",
+    "kspace_channel_order": [
+      "fft_raw_real",
+      "fft_raw_imag",
+      "fft_raw_abs_log",
+      "sin_fft_raw_phase",
+      "cos_fft_raw_phase"
+    ]
+  },
+  "all_finite": true,
+  "peak_resolved_count": 2015,
+  "peak_unresolved_count": 0,
+  "q_available_count": 2015,
+  "source_spectra_npz": "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\01_Data_and_Processed\\01_Processed_For_DeepLearning\\__final_2015_staging\\source_spectra\\againbic_7structures_bic_window_spectra_eps_kspace_CSR7excluded.npz",
+  "source_spectra_npz_sha256": "3e8b328b73a36f68f1e907828d1967bdd040bff9b503c572e602f690a85b1a77",
+  "no_model_training_performed": true
+}

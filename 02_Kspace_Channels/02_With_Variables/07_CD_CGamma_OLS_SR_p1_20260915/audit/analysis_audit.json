@@ -1,0 +1,240 @@
+{
+  "analysis_date": "2026-09-15",
+  "analysis_script": "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\02_Kspace_Channels\\02_With_Variables\\07_CD_CGamma_OLS_SR_p1_20260915\\code\\fit_cd_cgamma_peak_lnq_ols_sr_p1_20260915.py",
+  "strict_kspace_root": "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\01_Data_and_Processed\\01_Processed_For_DeepLearning\\strict_split\\kspace",
+  "cd_cgamma_npz": "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\01_Data_and_Processed\\01_Processed_For_DeepLearning\\C_D_C_Gamma_current2015.npz",
+  "cd_cgamma_grid_size": 529,
+  "cd_cgamma_source_channel_root": "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\01_Data_and_Processed\\00_New_Original_Data\\channels_CD_CGamma",
+  "cd_cgamma_replacement_audit": "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\02_Kspace_Channels\\02_With_Variables\\07_CD_CGamma_OLS_SR_p1_20260915\\audit\\C_D_CGamma_replacement_audit.json",
+  "fitted_channel_groups": [
+    "C_D_C_Gamma"
+  ],
+  "extratrees_fitted": false,
+  "output_root": "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\02_Kspace_Channels\\02_With_Variables\\07_CD_CGamma_OLS_SR_p1_20260915",
+  "n_samples": 2015,
+  "structure_counts": {
+    "AC": 289,
+    "AD": 289,
+    "CSR": 282,
+    "DAN": 288,
+    "PX": 289,
+    "SR": 289,
+    "TY": 289
+  },
+  "source_split_counts": {
+    "train": 1556,
+    "val": 238,
+    "test": 221
+  },
+  "explicit_exclusions": [
+    "DAN231",
+    "CSR187",
+    "CSR204",
+    "CSR221",
+    "CSR238",
+    "CSR255",
+    "CSR272",
+    "CSR289"
+  ],
+  "n_unresolved_in_formal_package": 0,
+  "lnQ_definition": "ln(interpolated_q) = ln(10) * log10(Q)",
+  "max_lnQ_relation_error": 0.0,
+  "cd_cgamma_center_excluded": true,
+  "cd_cgamma_fft_convention": "fftshift(fft2(eps2d - mean(eps2d)))",
+  "direction_selection_rule": "For each structure compare p1 and p2 using the four C_D/C_Gamma fits (peak position and lnQ); rank by median slice R2, mean slice R2, minimum slice R2, then ascending normalized MAE. SR is fixed to p1 by user correction; no ExtraTrees channels are fitted.",
+  "selected_directions": [
+    {
+      "structure": "AC",
+      "scan_axis": "p2",
+      "baseline_median_slice_r2": 0.9667851104023889,
+      "baseline_mean_slice_r2": 0.962523674422391,
+      "baseline_min_slice_r2": 0.9085894783777704,
+      "baseline_median_normalized_mae": 0.058259081782328,
+      "baseline_mean_normalized_mae": 0.06898214776653704,
+      "baseline_rows": 4,
+      "selection_rule": "For each structure compare p1 and p2 using the four C_D/C_Gamma fits (peak position and lnQ); rank by median slice R2, mean slice R2, minimum slice R2, then ascending normalized MAE. SR is fixed to p1 by user correction; no ExtraTrees channels are fitted.",
+      "selected": true
+    },
+    {
+      "structure": "AD",
+      "scan_axis": "p1",
+      "baseline_median_slice_r2": 0.9620803919934071,
+      "baseline_mean_slice_r2": 0.8276986392907655,
+      "baseline_min_slice_r2": 0.001674280601291378,
+      "baseline_median_normalized_mae": 0.12751278178563583,
+      "baseline_mean_normalized_mae": 0.15079523424618996,
+      "baseline_rows": 4,
+      "selection_rule": "For each structure compare p1 and p2 using the four C_D/C_Gamma fits (peak position and lnQ); rank by median slice R2, mean slice R2, minimum slice R2, then ascending normalized MAE. SR is fixed to p1 by user correction; no ExtraTrees channels are fitted.",
+      "selected": true
+    },
+    {
+      "structure": "CSR",
+      "scan_axis": "p2",
+      "baseline_median_slice_r2": 0.9683174700301702,
+      "baseline_mean_slice_r2": 0.9292425379435734,
+      "baseline_min_slice_r2": 0.5917336167909582,
+      "baseline_median_normalized_mae": 0.09120769743895962,
+      "baseline_mean_normalized_mae": 0.09762862602517532,
+      "baseline_rows": 4,
+      "selection_rule": "For each structure compare p1 and p2 using the four C_D/C_Gamma fits (peak position and lnQ); rank by median slice R2, mean slice R2, minimum slice R2, then ascending normalized MAE. SR is fixed to p1 by user correction; no ExtraTrees channels are fitted.",
+      "selected": true
+    },
+    {
+      "structure": "DAN",
+      "scan_axis": "p1",
+      "baseline_median_slice_r2": 0.9729347510589195,
+      "baseline_mean_slice_r2": 0.9208145395005176,
+      "baseline_min_slice_r2": 0.001270588467736089,
+      "baseline_median_normalized_mae": 0.12683482753781242,
+      "baseline_mean_normalized_mae": 0.11283691575925808,
+      "baseline_rows": 4,
+      "selection_rule": "For each structure compare p1 and p2 using the four C_D/C_Gamma fits (peak position and lnQ); rank by median slice R2, mean slice R2, minimum slice R2, then ascending normalized MAE. SR is fixed to p1 by user correction; no ExtraTrees channels are fitted.",
+      "selected": true
+    },
+    {
+      "structure": "PX",
+      "scan_axis": "p2",
+      "baseline_median_slice_r2": 0.836426368307723,
+      "baseline_mean_slice_r2": 0.6797835926449219,
+      "baseline_min_slice_r2": 0.02932770879598101,
+      "baseline_median_normalized_mae": 0.3129378005311537,
+      "baseline_mean_normalized_mae": 0.2863553504166071,
+      "baseline_rows": 4,
+      "selection_rule": "For each structure compare p1 and p2 using the four C_D/C_Gamma fits (peak position and lnQ); rank by median slice R2, mean slice R2, minimum slice R2, then ascending normalized MAE. SR is fixed to p1 by user correction; no ExtraTrees channels are fitted.",
+      "selected": true
+    },
+    {
+      "structure": "SR",
+      "scan_axis": "p1",
+      "baseline_median_slice_r2": 0.472995773571062,
+      "baseline_mean_slice_r2": 0.5761075381629841,
+      "baseline_min_slice_r2": 8.805558644409128e-05,
+      "baseline_median_normalized_mae": 0.36602710893458235,
+      "baseline_mean_normalized_mae": 0.30801113769012,
+      "baseline_rows": 4,
+      "selection_rule": "For each structure compare p1 and p2 using the four C_D/C_Gamma fits (peak position and lnQ); rank by median slice R2, mean slice R2, minimum slice R2, then ascending normalized MAE. SR is fixed to p1 by user correction; no ExtraTrees channels are fitted.",
+      "selected": true
+    },
+    {
+      "structure": "TY",
+      "scan_axis": "p2",
+      "baseline_median_slice_r2": 0.8835648409037755,
+      "baseline_mean_slice_r2": 0.844120571790006,
+      "baseline_min_slice_r2": 0.6172055586232401,
+      "baseline_median_normalized_mae": 0.2741001018604371,
+      "baseline_mean_normalized_mae": 0.26010458242167145,
+      "baseline_rows": 4,
+      "selection_rule": "For each structure compare p1 and p2 using the four C_D/C_Gamma fits (peak position and lnQ); rank by median slice R2, mean slice R2, minimum slice R2, then ascending normalized MAE. SR is fixed to p1 by user correction; no ExtraTrees channels are fitted.",
+      "selected": true
+    }
+  ],
+  "n_ols_all_direction_rows": 56,
+  "n_ols_all_direction_slice_rows": 952,
+  "n_ols_selected_direction_rows": 28,
+  "csr_branch": {
+    "structure": "CSR",
+    "scan_axis": "p2",
+    "fixed_axis": "p1",
+    "fixed_index": 9,
+    "fixed_value": 16.5,
+    "n_rows": 17,
+    "figure_stem": "CSR_branch_selected_direction_OLS"
+  },
+  "all_structure_branches": [
+    {
+      "structure": "AC",
+      "scan_axis": "p2",
+      "fixed_axis": "p1",
+      "fixed_index": 9,
+      "fixed_value": 75.0,
+      "n_rows": 17,
+      "figure_stem": "AC_branch_selected_direction_OLS"
+    },
+    {
+      "structure": "AD",
+      "scan_axis": "p1",
+      "fixed_axis": "p2",
+      "fixed_index": 9,
+      "fixed_value": 45.0,
+      "n_rows": 17,
+      "figure_stem": "AD_branch_selected_direction_OLS"
+    },
+    {
+      "structure": "CSR",
+      "scan_axis": "p2",
+      "fixed_axis": "p1",
+      "fixed_index": 9,
+      "fixed_value": 16.5,
+      "n_rows": 17,
+      "figure_stem": "CSR_branch_selected_direction_OLS"
+    },
+    {
+      "structure": "DAN",
+      "scan_axis": "p1",
+      "fixed_axis": "p2",
+      "fixed_index": 9,
+      "fixed_value": 120.0,
+      "n_rows": 17,
+      "figure_stem": "DAN_branch_selected_direction_OLS"
+    },
+    {
+      "structure": "PX",
+      "scan_axis": "p2",
+      "fixed_axis": "p1",
+      "fixed_index": 9,
+      "fixed_value": 400.0,
+      "n_rows": 17,
+      "figure_stem": "PX_branch_selected_direction_OLS"
+    },
+    {
+      "structure": "SR",
+      "scan_axis": "p1",
+      "fixed_axis": "p2",
+      "fixed_index": 9,
+      "fixed_value": 62.5,
+      "n_rows": 17,
+      "figure_stem": "SR_branch_selected_direction_OLS"
+    },
+    {
+      "structure": "TY",
+      "scan_axis": "p2",
+      "fixed_axis": "p1",
+      "fixed_index": 9,
+      "fixed_value": 630.0,
+      "n_rows": 17,
+      "figure_stem": "TY_branch_selected_direction_OLS"
+    }
+  ],
+  "figure_outputs": [
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\02_Kspace_Channels\\02_With_Variables\\07_CD_CGamma_OLS_SR_p1_20260915\\figures\\AC_branch_selected_direction_OLS.png",
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\02_Kspace_Channels\\02_With_Variables\\07_CD_CGamma_OLS_SR_p1_20260915\\figures\\AC_branch_selected_direction_OLS.svg",
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\02_Kspace_Channels\\02_With_Variables\\07_CD_CGamma_OLS_SR_p1_20260915\\figures\\AC_branch_selected_direction_OLS.pdf",
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\02_Kspace_Channels\\02_With_Variables\\07_CD_CGamma_OLS_SR_p1_20260915\\figures\\AD_branch_selected_direction_OLS.png",
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\02_Kspace_Channels\\02_With_Variables\\07_CD_CGamma_OLS_SR_p1_20260915\\figures\\AD_branch_selected_direction_OLS.svg",
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\02_Kspace_Channels\\02_With_Variables\\07_CD_CGamma_OLS_SR_p1_20260915\\figures\\AD_branch_selected_direction_OLS.pdf",
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\02_Kspace_Channels\\02_With_Variables\\07_CD_CGamma_OLS_SR_p1_20260915\\figures\\CSR_branch_selected_direction_OLS.png",
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\02_Kspace_Channels\\02_With_Variables\\07_CD_CGamma_OLS_SR_p1_20260915\\figures\\CSR_branch_selected_direction_OLS.svg",
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\02_Kspace_Channels\\02_With_Variables\\07_CD_CGamma_OLS_SR_p1_20260915\\figures\\CSR_branch_selected_direction_OLS.pdf",
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\02_Kspace_Channels\\02_With_Variables\\07_CD_CGamma_OLS_SR_p1_20260915\\figures\\DAN_branch_selected_direction_OLS.png",
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\02_Kspace_Channels\\02_With_Variables\\07_CD_CGamma_OLS_SR_p1_20260915\\figures\\DAN_branch_selected_direction_OLS.svg",
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\02_Kspace_Channels\\02_With_Variables\\07_CD_CGamma_OLS_SR_p1_20260915\\figures\\DAN_branch_selected_direction_OLS.pdf",
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\02_Kspace_Channels\\02_With_Variables\\07_CD_CGamma_OLS_SR_p1_20260915\\figures\\PX_branch_selected_direction_OLS.png",
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\02_Kspace_Channels\\02_With_Variables\\07_CD_CGamma_OLS_SR_p1_20260915\\figures\\PX_branch_selected_direction_OLS.svg",
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\02_Kspace_Channels\\02_With_Variables\\07_CD_CGamma_OLS_SR_p1_20260915\\figures\\PX_branch_selected_direction_OLS.pdf",
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\02_Kspace_Channels\\02_With_Variables\\07_CD_CGamma_OLS_SR_p1_20260915\\figures\\SR_branch_selected_direction_OLS.png",
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\02_Kspace_Channels\\02_With_Variables\\07_CD_CGamma_OLS_SR_p1_20260915\\figures\\SR_branch_selected_direction_OLS.svg",
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\02_Kspace_Channels\\02_With_Variables\\07_CD_CGamma_OLS_SR_p1_20260915\\figures\\SR_branch_selected_direction_OLS.pdf",
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\02_Kspace_Channels\\02_With_Variables\\07_CD_CGamma_OLS_SR_p1_20260915\\figures\\TY_branch_selected_direction_OLS.png",
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\02_Kspace_Channels\\02_With_Variables\\07_CD_CGamma_OLS_SR_p1_20260915\\figures\\TY_branch_selected_direction_OLS.svg",
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\02_Kspace_Channels\\02_With_Variables\\07_CD_CGamma_OLS_SR_p1_20260915\\figures\\TY_branch_selected_direction_OLS.pdf",
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\02_Kspace_Channels\\02_With_Variables\\07_CD_CGamma_OLS_SR_p1_20260915\\figures\\all_structures_branch_overview.png",
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\02_Kspace_Channels\\02_With_Variables\\07_CD_CGamma_OLS_SR_p1_20260915\\figures\\all_structures_branch_overview.svg",
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\02_Kspace_Channels\\02_With_Variables\\07_CD_CGamma_OLS_SR_p1_20260915\\figures\\all_structures_branch_overview.pdf"
+  ],
+  "source_hashes": {
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\01_Data_and_Processed\\01_Processed_For_DeepLearning\\strict_split\\kspace\\train.npz": "5dd48e4bb1b69e50e536fd2628e9ec210f5e571d84a170dbcfefe539b03f41dd",
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\01_Data_and_Processed\\01_Processed_For_DeepLearning\\strict_split\\kspace\\val.npz": "6a7d6b68530306cfe6438eae4b07692a29e487716bcc5aaa4de5f20fe03d847f",
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\01_Data_and_Processed\\01_Processed_For_DeepLearning\\strict_split\\kspace\\test.npz": "24e4d81ac72d60beefe111ef08bca9deb349076dabc54109217f2b75d1d21a20",
+    "C:\\Users\\lst12\\Desktop\\FFTBIC_NewData_Rebuild_20260914\\01_Data_and_Processed\\01_Processed_For_DeepLearning\\C_D_C_Gamma_current2015.npz": "9caf94d8a854143b40cf7c9ded83df17161a6d1a742364f523fbfe282f009e9f"
+  }
+}

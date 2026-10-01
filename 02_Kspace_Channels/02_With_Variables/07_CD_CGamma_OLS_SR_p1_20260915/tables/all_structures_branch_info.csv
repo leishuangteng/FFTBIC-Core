@@ -1,0 +1,8 @@
+﻿structure,scan_axis,fixed_axis,fixed_index,fixed_value,n_rows,figure_stem
+AC,p2,p1,9,75.0,17,AC_branch_selected_direction_OLS
+AD,p1,p2,9,45.0,17,AD_branch_selected_direction_OLS
+CSR,p2,p1,9,16.5,17,CSR_branch_selected_direction_OLS
+DAN,p1,p2,9,120.0,17,DAN_branch_selected_direction_OLS
+PX,p2,p1,9,400.0,17,PX_branch_selected_direction_OLS
+SR,p1,p2,9,62.5,17,SR_branch_selected_direction_OLS
+TY,p2,p1,9,630.0,17,TY_branch_selected_direction_OLS
